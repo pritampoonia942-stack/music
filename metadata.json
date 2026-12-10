@@ -1,0 +1,6 @@
+{
+  "name": "AuraPlay",
+  "description": "An offline Android music player blending PixelPlay's Material 3 Expressive dynamic color and wavy controls with Apple Music's frosted glass elegance, featuring synced lyrics, Up-Next queue management, 5-band Equalizer, sleep timer, and custom playlists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
